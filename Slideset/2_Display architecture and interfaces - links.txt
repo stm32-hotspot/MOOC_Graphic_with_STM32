@@ -1,0 +1,14 @@
+3_Display architecture and interface - links
+
+AN5051 - Graphic memory optimization with STM32 Chrom-GRC
+http://www.st.com/resource/en/application_note/dm00407777.pdf
+
+AN4861 - LCD TFT display controller (LTDC) on STM32 MCUs
+http://www.st.com/resource/en/application_note/dm00287603.pdf
+
+AN4860 - DSI Host on STM32F4 Series and STM32F7 Series microcontrollers
+http://www.st.com/resource/en/application_note/dm00287601.pdf
+
+AN4943 - Using the Chrom-ART Accelerator to refresh an LC-TFT display on STM32L496xx/L4A6xx/L4Sxxx microcontrollers
+http://www.st.com/resource/en/application_note/dm00338361.pdf
+

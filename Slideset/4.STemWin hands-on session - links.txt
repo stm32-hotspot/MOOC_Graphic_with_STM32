@@ -1,0 +1,16 @@
+5_STemWin hands-on session - links
+
+STemWin standalone library
+http://www.st.com/en/embedded-software/stemwin.html
+
+Segger emWin library
+https://www.segger.com/downloads/emwin/
+
+EmWin User Manual
+https://www.segger.com/downloads/emwin/UM03001_emWin5.pdf
+
+STM32F469 Discovery Board web page
+http://www.st.com/en/evaluation-tools/32f469idiscovery.html
+
+SW4STM32 web page
+http://www.st.com/en/development-tools/sw4stm32.html
